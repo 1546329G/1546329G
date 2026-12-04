@@ -66,18 +66,6 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
 </p>
 
-### Linux, sistemas & virtualización
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white" />
-  <img src="https://img.shields.io/badge/KVM-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/systemd-333333?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
 ### DevOps, contenedores & CI/CD
 
 <p>

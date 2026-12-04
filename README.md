@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy William 👋
+# Hola, soy William
 
 ### Backend Developer · Cloud Infrastructure · DevOps · AI Integrations
 
@@ -16,7 +16,7 @@ Construyo aplicaciones backend, administro infraestructura Linux y conecto servi
 
 ---
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
 Me interesa diseñar, construir y mantener sistemas completos: desde el desarrollo de APIs hasta su despliegue, seguridad y observabilidad en servidores e infraestructura cloud.
 
@@ -29,7 +29,7 @@ Me interesa diseñar, construir y mantener sistemas completos: desde el desarrol
 - Integración de asistentes de IA mediante **Model Context Protocol (MCP)**.
 - Seguridad aplicada: OAuth, mínimo privilegio, aislamiento y verificación criptográfica.
 
-## 🚀 Proyecto destacado
+## Proyecto destacado
 
 ### [Gandy MCP — AI Infrastructure Observability](https://github.com/1546329G/gandy-mcp)
 
@@ -51,29 +51,9 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
 
 ---
 
-## ⚡ Tecnologías y herramientas
+## Tecnologías y herramientas
 
-### 💻 Lenguajes
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-</p>
-
-### 🚀 Backend & APIs
-
-<p>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JSON--RPC-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/WebSockets-181717?style=for-the-badge" />
-</p>
-
-### ☁️ Cloud platforms & proveedores
+### Cloud platforms & proveedores
 
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
@@ -86,7 +66,7 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
 </p>
 
-### 🐧 Linux, sistemas & virtualización
+### Linux, sistemas & virtualización
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
@@ -98,7 +78,7 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/systemd-333333?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
-### 🐳 DevOps, contenedores & CI/CD
+### DevOps, contenedores & CI/CD
 
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
@@ -112,7 +92,7 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/CI%2FCD-22C55E?style=for-the-badge" />
 </p>
 
-### 🗄️ Bases de datos & almacenamiento
+### Bases de datos & almacenamiento
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
@@ -121,7 +101,7 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/Object_Storage-FF9900?style=for-the-badge" />
 </p>
 
-### 🤖 Inteligencia artificial & automatización
+### Inteligencia artificial & automatización
 
 <p>
   <img src="https://img.shields.io/badge/MCP-181818?style=for-the-badge" />
@@ -135,7 +115,7 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
 
 ---
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
 

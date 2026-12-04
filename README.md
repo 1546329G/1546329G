@@ -112,18 +112,6 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/CI%2FCD-22C55E?style=for-the-badge" />
 </p>
 
-### 🌐 Redes, proxy & balanceo
-
-<p>
-  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" />
-  <img src="https://img.shields.io/badge/HAProxy-106DA9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Reverse_Proxy-009639?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Load_Balancing-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/TLS_HTTPS-22C55E?style=for-the-badge" />
-</p>
-
 ### 🗄️ Bases de datos & almacenamiento
 
 <p>
@@ -143,27 +131,6 @@ Una herramienta para conectar asistentes como Claude y ChatGPT con infraestructu
   <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/AI_Agents-6366F1?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Tool_Calling-0EA5E9?style=for-the-badge" />
-</p>
-
-### 🔐 Seguridad & observabilidad
-
-<p>
-  <img src="https://img.shields.io/badge/Zero_Trust-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Authelia-113155?style=for-the-badge&logo=authelia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ed25519-181717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SHA--256-22C55E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Sandboxing-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=for-the-badge&logo=uptimekuma&logoColor=black" />
-  <img src="https://img.shields.io/badge/Dozzle-2496ED?style=for-the-badge" />
-</p>
-
-### 🎨 Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
 ---
